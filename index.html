@@ -855,6 +855,110 @@
           </div>
         </div>
       </section>
+      <!-- Our Sales Network Section -->
+      <section class="py-20 lg:py-28 bg-surface text-on-surface" id="sales-network">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+          <div class="max-w-2xl space-y-3 mb-12">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary">
+              <span class="material-symbols-outlined text-[16px]">groups</span>
+              <span class="font-label-md text-label-md uppercase font-bold tracking-wider">Our Team</span>
+            </div>
+            <h2 class="font-headline-xl text-headline-xl text-neutral-900 font-bold tracking-tight">Our Sales Network Across India</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              A dedicated field force of zonal, regional and area managers supporting our distributors and farmers in every region we serve.
+            </p>
+          </div>
+
+          <!-- Zone leadership -->
+          <h3 class="font-headline-sm text-headline-sm font-bold text-neutral-900 mb-5">Zone Leadership</h3>
+          <div id="sn-leaders" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16"></div>
+
+          <!-- Zone filter -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
+            <h3 class="font-headline-sm text-headline-sm font-bold text-neutral-900">Regional Teams</h3>
+            <div id="sn-filters" class="flex flex-wrap items-center gap-2"></div>
+          </div>
+          <div id="sn-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+          <p class="mt-8 font-label-md text-label-md text-on-surface-variant">
+            <span class="font-bold text-neutral-900">Roles:</span>
+            ZSM &ndash; Zonal Sales Manager &middot; Sr. RM &ndash; Senior Regional Manager &middot; RM &ndash; Regional Manager &middot;
+            DRM &ndash; District Regional Manager &middot; ASM &ndash; Area Sales Manager
+          </p>
+        </div>
+      </section>
+
+      <script>
+      /* Sales network data (edit here to update names) */
+      const SALES_NETWORK = {"leaders":[{"name":"Satinder Pal Gill","role":"Zonal Sales Manager","short":"ZSM","zones":["North","Haryana"],"regions":["Ganganagar","Haryana (Paddy)","Hisar","Jaipur","Punjab (Cotton)","Punjab (Paddy)"],"phone":"+91 90417 35799"},{"name":"Pondugula Venkata PCS Reddy","role":"Zonal Sales Manager","short":"ZSM","zones":["South"],"regions":["Andhra Pradesh","Tamil Nadu","Kerala","Telangana"],"phone":"+91 70872 38766"},{"name":"Santanu Acharya","role":"Zonal Sales Manager","short":"ZSM","zones":["East"],"regions":["Assam","Odisha","Jalpaiguri","West Bengal"],"phone":"+91 70872 38937"},{"name":"Prashant Munde","role":"Zonal Sales Manager","short":"ZSM","zones":["West","South"],"regions":["Akola","Karnataka","Pune"],"phone":"+91 70872 38958"},{"name":"Atul Rai","role":"Senior Regional Manager","short":"Sr. RM","zones":["East","Uttar Pradesh"],"regions":["Bihar","Uttar Pradesh East","Uttar Pradesh West"],"phone":"+91 94534 79775"},{"name":"Amar Singh Shivhare","role":"Senior Regional Manager","short":"Sr. RM","zones":["Central"],"regions":["Gujarat","Madhya Pradesh","Raipur"],"phone":"+91 97526 52714"}],"regions":[{"name":"Akola","zone":"West","zsm":[],"srm":["Prashant Munde"],"terr":[{"label":"1","rm":[],"drm":["Sachine Khotele"],"asm":[]},{"label":"2","rm":[],"drm":["Dipak Ghate"],"asm":[]},{"label":"3","rm":[],"drm":["Gokul V. Lad"],"asm":[]}]},{"name":"Andhra Pradesh","zone":"South","zsm":["Pondugula Venkata PCS Reddy"],"srm":[],"terr":[{"label":"1","rm":["Balaji Duvvuru"],"drm":[],"asm":[]},{"label":"2","rm":["P Suresh Reddy"],"drm":[],"asm":[]}]},{"name":"Assam","zone":"East","zsm":["Santanu Acharya"],"srm":[],"terr":[{"label":"1","rm":[],"drm":["Georges Kaddar"],"asm":["Pranjit Boruah"]},{"label":"2","rm":[],"drm":["Buddha Debdass"],"asm":["Habibur Rahman","Sanjoy Chanda"]},{"label":"3","rm":[],"drm":["Ankur Narayan Goswami"],"asm":[]}]},{"name":"Bihar","zone":"East","zsm":[],"srm":["Atul Rai"],"terr":[{"label":"1","rm":["Rama Shankar"],"drm":[],"asm":[]},{"label":"2","rm":["Satish Mallick"],"drm":[],"asm":["Md. Arshad"]}]},{"name":"Ganganagar","zone":"North","zsm":["Satinder Pal Gill"],"srm":[],"terr":[{"label":null,"rm":["Mahendra Pal Saharan"],"drm":[],"asm":[]}]},{"name":"Gujarat","zone":"Central","zsm":[],"srm":["Amar Singh Shivhare"],"terr":[{"label":"Main","rm":[],"drm":[],"asm":[]},{"label":"1","rm":[],"drm":["Parth Bharatbhai"],"asm":[]},{"label":"2","rm":["Patel Prakash Kumar"],"drm":[],"asm":[]}]},{"name":"Haryana (Paddy)","zone":"Haryana","zsm":["Satinder Pal Gill"],"srm":[],"terr":[{"label":null,"rm":["Naveen Saini"],"drm":[],"asm":["Dushyant Singh"]}]},{"name":"Hisar","zone":"Haryana","zsm":["Satinder Pal Gill"],"srm":[],"terr":[{"label":null,"rm":["Naveen Saini"],"drm":[],"asm":[]}]},{"name":"Jaipur","zone":"North","zsm":["Satinder Pal Gill"],"srm":[],"terr":[{"label":null,"rm":["Dinesh Meena"],"drm":[],"asm":["Sushil Kumar"]}]},{"name":"Karnataka","zone":"South","zsm":["Prashant Munde"],"srm":["Ravindra Hugar"],"terr":[{"label":"1","rm":[],"drm":[],"asm":[]},{"label":"2","rm":["Vinay"],"drm":[],"asm":[]}]},{"name":"Madhya Pradesh","zone":"Central","zsm":[],"srm":["Amar Singh Shivhare"],"terr":[{"label":"1","rm":[],"drm":["Meharwan Singh"],"asm":[]},{"label":"3","rm":[],"drm":["Raghuvendra Prasad"],"asm":[]},{"label":"4","rm":[],"drm":["Kamlesh Tripathi"],"asm":[]},{"label":"5","rm":[],"drm":["Rajendra Patidar"],"asm":[]}]},{"name":"Odisha","zone":"East","zsm":["Santanu Acharya"],"srm":[],"terr":[{"label":null,"rm":[],"drm":["Purna Chandra"],"asm":["Baikuntha Nath","Anil Malik"]}]},{"name":"Pune","zone":"West","zsm":[],"srm":["Prashant Munde"],"terr":[{"label":"1","rm":[],"drm":["Santosh Dubey-MHP"],"asm":[]},{"label":"2","rm":[],"drm":["Yuvraj Atpadkar-MHP"],"asm":[]},{"label":"3","rm":[],"drm":[],"asm":["Amar Kanade-mhp"]}]},{"name":"Punjab (Cotton)","zone":"North","zsm":["Satinder Pal Gill"],"srm":[],"terr":[{"label":"1","rm":[],"drm":["Balkaran Singh Brar"],"asm":["Boota Singh","Kulwinder Singh"]},{"label":"Main","rm":[],"drm":["Karamjit Singh"],"asm":["Kamaljeet Singh"]}]},{"name":"Punjab (Paddy)","zone":"North","zsm":["Satinder Pal Gill"],"srm":[],"terr":[{"label":null,"rm":["Pardeep"],"drm":["Pramod Sharma"],"asm":[]}]},{"name":"Raipur","zone":"Central","zsm":[],"srm":["Amar Singh Shivhare"],"terr":[{"label":null,"rm":["Vinod Yadav"],"drm":[],"asm":["Prem Chandrakar"]}]},{"name":"Tamil Nadu","zone":"South","zsm":["Pondugula Venkata PCS Reddy"],"srm":[],"terr":[{"label":null,"rm":["Arul Xavier"],"drm":[],"asm":[]}]},{"name":"Kerala","zone":"South","zsm":["Pondugula Venkata PCS Reddy"],"srm":[],"terr":[{"label":null,"rm":["Arul Xavier"],"drm":[],"asm":[]}]},{"name":"Telangana","zone":"South","zsm":["Pondugula Venkata PCS Reddy"],"srm":[],"terr":[{"label":null,"rm":["V Anwar Basha"],"drm":[],"asm":[]}]},{"name":"Uttar Pradesh East","zone":"Uttar Pradesh","zsm":[],"srm":["Atul Rai"],"terr":[{"label":"1","rm":[],"drm":["Dharminder Yadav"],"asm":[]},{"label":"2","rm":["Sudhir Kumar Panwar"],"drm":[],"asm":[]}]},{"name":"Uttar Pradesh West","zone":"Uttar Pradesh","zsm":[],"srm":["Atul Rai"],"terr":[{"label":"1","rm":["Anil Kumar"],"drm":[],"asm":[]},{"label":"2","rm":["Himanshu Chand"],"drm":[],"asm":[]}]},{"name":"Jalpaiguri","zone":"East","zsm":["Santanu Acharya"],"srm":[],"terr":[{"label":null,"rm":[],"drm":["Bibek Ranjan Das"],"asm":[]}]},{"name":"West Bengal","zone":"East","zsm":["Santanu Acharya"],"srm":[],"terr":[{"label":"2","rm":["Prabir Kumar"],"drm":[],"asm":[]},{"label":"3","rm":["Sanjib Debnath"],"drm":[],"asm":[]}]}]};
+      (function () {
+        var ZONES = ["North", "Haryana", "Uttar Pradesh", "East", "West", "Central", "South"];
+        var ZONE_CHIP = {
+          'North': 'bg-primary/10 text-primary', 'Haryana': 'bg-amber-100 text-amber-700',
+          'Uttar Pradesh': 'bg-navy/10 text-navy', 'East': 'bg-secondary-container text-on-secondary-container',
+          'West': 'bg-tertiary-fixed text-tertiary', 'Central': 'bg-primary-fixed/50 text-on-primary-fixed-variant',
+          'South': 'bg-surface-container-high text-on-surface-variant'
+        };
+        var ROLE_BADGE = {
+          'ZSM': 'bg-navy text-on-primary', 'Sr. RM': 'bg-primary text-on-primary',
+          'RM': 'bg-amber-100 text-amber-700', 'DRM': 'bg-secondary-container text-on-secondary-container',
+          'ASM': 'bg-surface-container-high text-on-surface-variant'
+        };
+        var AVATAR = ['bg-primary', 'bg-navy', 'bg-amber-700'];
+        function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+        function badge(role) {
+          return '<span class="shrink-0 w-12 text-center px-1.5 py-0.5 rounded-md font-label-sm text-label-sm font-bold ' + ROLE_BADGE[role] + '">' + role + '</span>';
+        }
+        function person(role, name) {
+          return '<div class="flex items-center gap-2.5">' + badge(role) + '<span class="font-body-sm text-body-sm text-neutral-900 font-semibold">' + esc(name) + '</span></div>';
+        }
+        function initials(n) { return n.split(' ').filter(Boolean).slice(0, 2).map(function (w) { return w[0]; }).join('').toUpperCase(); }
+
+        var leadersEl = document.getElementById('sn-leaders');
+        leadersEl.innerHTML = SALES_NETWORK.leaders.map(function (l, i) {
+          var tel = l.phone ? '<a href="tel:' + l.phone.replace(/\s/g, '') + '" class="inline-flex items-center gap-1.5 text-primary font-label-lg text-label-lg font-bold hover:underline"><span class="material-symbols-outlined text-[18px]">call</span>' + l.phone + '</a>' : '';
+          return '<div class="bg-surface-container-lowest rounded-2xl border border-border-subtle p-6 flex gap-4 shadow-sm hover:shadow-lg transition-shadow">' +
+            '<div class="w-14 h-14 shrink-0 rounded-full ' + AVATAR[i % 3] + ' text-on-primary flex items-center justify-center font-headline-sm text-headline-sm font-bold">' + initials(l.name) + '</div>' +
+            '<div class="min-w-0 space-y-1.5">' +
+              '<h4 class="font-title-md text-title-md font-bold text-neutral-900">' + esc(l.name) + '</h4>' +
+              '<div class="flex items-center gap-2">' + badge(l.short) + '<span class="font-label-md text-label-md text-on-surface-variant">' + l.role + '</span></div>' +
+              '<p class="font-body-sm text-body-sm text-on-surface-variant">' + esc(l.regions.join(', ')) + '</p>' + tel +
+            '</div></div>';
+        }).join('');
+
+        var grid = document.getElementById('sn-grid');
+        grid.innerHTML = SALES_NETWORK.regions.map(function (g) {
+          var lead = g.zsm.map(function (n) { return person('ZSM', n); }).concat(g.srm.map(function (n) { return person('Sr. RM', n); })).join('');
+          var terr = g.terr.map(function (t) {
+            var rows = t.rm.map(function (n) { return person('RM', n); }).concat(t.drm.map(function (n) { return person('DRM', n); }), t.asm.map(function (n) { return person('ASM', n); })).join('');
+            if (!rows) return '';
+            var cap = t.label ? '<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-2">' + (t.label === 'Main' ? 'Main Territory' : 'Territory ' + esc(t.label)) + '</p>' : '';
+            return '<div>' + cap + '<div class="space-y-2">' + rows + '</div></div>';
+          }).join('');
+          return '<article class="sn-card bg-surface-container-lowest rounded-2xl border border-border-subtle p-6 flex flex-col gap-4 shadow-sm hover:shadow-lg transition-shadow" data-zone="' + g.zone + '">' +
+            '<div class="flex items-start justify-between gap-3"><h4 class="font-headline-sm text-headline-sm font-bold text-neutral-900">' + esc(g.name) + '</h4>' +
+            '<span class="shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold ' + ZONE_CHIP[g.zone] + '">' + g.zone + '</span></div>' +
+            (lead ? '<div class="space-y-2 pb-4 border-b border-border-subtle">' + lead + '</div>' : '') +
+            (terr ? '<div class="space-y-4">' + terr + '</div>' : '') + '</article>';
+        }).join('');
+
+        var filters = document.getElementById('sn-filters');
+        var ON = 'px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold shadow-sm transition-all';
+        var OFF = 'px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-md text-label-md font-semibold transition-all';
+        filters.innerHTML = ['All'].concat(ZONES).map(function (z) {
+          return '<button type="button" data-zone="' + z + '" class="' + (z === 'All' ? ON : OFF) + '">' + (z === 'All' ? 'All Zones' : z) + '</button>';
+        }).join('');
+        filters.addEventListener('click', function (e) {
+          var b = e.target.closest('button'); if (!b) return;
+          var z = b.getAttribute('data-zone');
+          filters.querySelectorAll('button').forEach(function (x) { x.className = x === b ? ON : OFF; });
+          grid.querySelectorAll('.sn-card').forEach(function (c) {
+            c.style.display = (z === 'All' || c.getAttribute('data-zone') === z) ? '' : 'none';
+          });
+        });
+      })();
+      </script>
+
       <section class="py-20 lg:py-28 bg-deep-forest text-on-primary relative overflow-hidden" id="story-timeline">
         <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
           <!-- Timeline Header -->
