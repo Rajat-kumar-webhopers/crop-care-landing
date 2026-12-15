@@ -852,7 +852,7 @@
             <div class="relative flex justify-center">
               <img src="https://cropcare.co.in/wp-content/uploads/2022/03/logowp-150x158.png" alt="" aria-hidden="true"
                 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2/5 max-w-[200px] opacity-[0.12] pointer-events-none select-none z-10" />
-              <img src="./images/crop-care-presence-map-new.svg" alt="Map of India showing Crop Care presence by state and station" class="w-full max-w-lg h-auto" loading="lazy" />
+              <img src="./images/crop-care-presence-map-new.png" alt="Map of India showing Crop Care presence by state and station" class="w-full max-w-lg h-auto" loading="lazy" />
             </div>
           </div>
         </div>
@@ -930,16 +930,14 @@
 
         var grid = document.getElementById('sn-grid');
         grid.innerHTML = SALES_NETWORK.regions.map(function (g) {
-          var seen = {};
-          var rows = [['RM', 'rm'], ['DRM', 'drm'], ['ASM', 'asm']].map(function (r) {
-            return g.terr.map(function (t) { return t[r[1]]; }).reduce(function (a, b) { return a.concat(b); }, [])
-              .filter(function (n) { var k = r[0] + n; if (seen[k]) return false; seen[k] = 1; return true; })
-              .map(function (n) { return person(r[0], n); }).join('');
-          }).join('');
+          var roles = [];
+          if (g.zsm.length) roles.push('ZSM');
+          if (g.srm.length) roles.push('Sr. RM');
+          var rows = roles.map(function (r) { return badge(r); }).join('');
           return '<article class="sn-card bg-surface-container-lowest rounded-2xl border border-border-subtle p-6 flex flex-col gap-4 shadow-sm hover:shadow-lg transition-shadow" data-zone="' + g.zone + '">' +
             '<div class="flex items-start justify-between gap-3"><h4 class="font-[Poppins,sans-serif] text-headline-sm font-bold text-neutral-900">' + esc(g.name) + '</h4>' +
             '<span class="shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold ' + ZONE_CHIP[g.zone] + '">' + g.zone + '</span></div>' +
-            (rows ? '<div class="space-y-2.5">' + rows + '</div>' : '') + '</article>';
+            (rows ? '<div class="flex flex-wrap gap-2">' + rows + '</div>' : '') + '</article>';
         }).join('');
 
         var filters = document.getElementById('sn-filters');
